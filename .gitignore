@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build tooling & config
+gulpfile.js
+package.json
+package-lock.json
+.travis.yml
+
+# SCSS source (compiled CSS is already in css/)
+scss/
+
+# Unminified CSS/JS duplicates (min versions are used)
+css/resume.css
+js/resume.js
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Misc
+*.log
